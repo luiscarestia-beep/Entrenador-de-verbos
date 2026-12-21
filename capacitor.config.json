@@ -1,0 +1,6 @@
+{
+  "appId": "ar.scrabble.entrenadorverbos",
+  "appName": "Entrenador de verbos",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
